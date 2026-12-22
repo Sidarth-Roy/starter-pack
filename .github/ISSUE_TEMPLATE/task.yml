@@ -1,0 +1,25 @@
+name: Task
+description: A piece of work with a clear finish line
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true once this is finished, and why does it matter?
+    validations:
+      required: true
+
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: A check that anyone could run to confirm it is finished.
+      placeholder: "Example: a direct push to main is rejected."
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Links, context or constraints. Optional.
